@@ -79,43 +79,83 @@ chart_date,target_date,song_key,rank_at_forecast,song,artist,current_movement,pr
 2026-10-24,2026-10-31,cold|deadpoetsociety,38,Cold,Dead Poet Society,Subiu,Subiu,62.7,Desceu,40.0,False
 2026-10-24,2026-10-31,tonight|socialdistortion,39,Tonight,Social Distortion,Desceu,Saiu,55.5,Saiu,,True
 2026-10-24,2026-10-31,writemealetter|beabadoobee,40,Write Me A Letter,beabadoobee,Estreia,Subiu,60.2,Subiu,34.0,True
-2026-10-31,2026-11-07,wemightaswellbestrangers|weezerfeaturingwednesday,1,We Might As Well Be Strangers,Weezer Featuring Wednesday,Subiu,Manteve,51.4,,,
-2026-10-31,2026-11-07,selfaware|tempercity,2,Self Aware,Temper City,Desceu,Desceu,42.0,,,
-2026-10-31,2026-11-07,foolsgold|buffalotrafficjam,3,Fool's Gold,Buffalo Traffic Jam,Subiu,Desceu,37.2,,,
-2026-10-31,2026-11-07,babydoll|dominicfike,4,Babydoll,Dominic Fike,Subiu,Subiu,37.4,,,
-2026-10-31,2026-11-07,beachesintennessee|cagetheelephant,5,Beaches In Tennessee,Cage the Elephant,Desceu,Desceu,59.4,,,
-2026-10-31,2026-11-07,nomoreregrets|almostmonday,6,no more regrets,almost monday,Subiu,Subiu,47.8,,,
-2026-10-31,2026-11-07,loser|tameimpala,7,Loser,Tame Impala,Desceu,Subiu,35.6,,,
-2026-10-31,2026-11-07,window|foofighters,8,Window,Foo Fighters,Subiu,Subiu,49.8,,,
-2026-10-31,2026-11-07,inmyroom|juliawolf,9,In My Room,Julia Wolf,Desceu,Desceu,63.4,,,
-2026-10-31,2026-11-07,lovetogo|edgehill,10,Love To Go,Edgehill,Manteve,Subiu,49.8,,,
-2026-10-31,2026-11-07,iusedtogotothisbar|joycemanor,11,I Used To Go To This Bar,Joyce Manor,Subiu,Subiu,47.7,,,
-2026-10-31,2026-11-07,ikindalikethat|theparadox,12,I Kinda Like That,The Paradox,Desceu,Subiu,45.9,,,
-2026-10-31,2026-11-07,freakinout|dexterandthemoonrocks,13,Freakin' Out,Dexter And The Moonrocks,Desceu,Desceu,46.1,,,
-2026-10-31,2026-11-07,private|theneighbourhood,14,Private,The Neighbourhood,Subiu,Subiu,49.8,,,
-2026-10-31,2026-11-07,evergreen|youngthegiant,15,Evergreen,Young the Giant,Desceu,Subiu,42.2,,,
-2026-10-31,2026-11-07,marianne|fontainesdc,16,Marianne,FONTAINES D.C.,Manteve,Subiu,49.8,,,
-2026-10-31,2026-11-07,ohyeah|stevelacy,17,Oh Yeah?,Steve Lacy,Manteve,Subiu,48.9,,,
-2026-10-31,2026-11-07,youngagain|shinedown,18,Young Again,Shinedown,Subiu,Subiu,49.8,,,
-2026-10-31,2026-11-07,dontwannagohometonight|threedaysgrace,19,Don't Wanna Go Home Tonight,Three Days Grace,Subiu,Subiu,50.2,,,
-2026-10-31,2026-11-07,heartstop|therevivalists,20,Heart Stop,The Revivalists,Manteve,Subiu,52.4,,,
-2026-10-31,2026-11-07,ftr|sublime,21,F.T.R.,Sublime,Subiu,Subiu,62.6,,,
-2026-10-31,2026-11-07,backseatdrivin|slightlystoopidwizkhalifaglove,22,Backseat Drivin',"Slightly Stoopid , Wiz Khalifa & G. Love",Subiu,Subiu,50.8,,,
-2026-10-31,2026-11-07,exitsigns|leap,23,Exit Signs,LEAP,Subiu,Subiu,52.4,,,
-2026-10-31,2026-11-07,lostboys|phoebebridgers,24,Lost Boys,Phoebe Bridgers,Desceu,Desceu,43.4,,,
-2026-10-31,2026-11-07,high|incolor,25,High,In Color,Subiu,Subiu,52.4,,,
-2026-10-31,2026-11-07,burningout|thelindalindas,26,Burning Out,The Linda Lindas,Subiu,Subiu,48.1,,,
-2026-10-31,2026-11-07,cryogen|muse,27,Cryogen,Muse,Subiu,Subiu,41.4,,,
-2026-10-31,2026-11-07,stoneoverwater|deathcabforcutie,28,Stone Over Water,Death Cab for Cutie,Subiu,Subiu,63.0,,,
-2026-10-31,2026-11-07,roses|chvrches,29,Roses,Chvrches,Subiu,Subiu,63.0,,,
-2026-10-31,2026-11-07,blackstars|thesmashingpumpkins,30,Black Stars,The Smashing Pumpkins,Estreia,Subiu,65.5,,,
-2026-10-31,2026-11-07,kissmelikeyoumissher|adultleisure,31,Kiss Me Like You Miss Her,Adult Leisure,Subiu,Subiu,62.3,,,
-2026-10-31,2026-11-07,edgeoftheearth|thebeaches,32,Edge Of The Earth,The Beaches,Desceu,Desceu,40.5,,,
-2026-10-31,2026-11-07,mybodyisntready|sombr,33,My Body Isn't Ready,sombr,Desceu,Subiu,48.6,,,
-2026-10-31,2026-11-07,writemealetter|beabadoobee,34,Write Me A Letter,beabadoobee,Subiu,Subiu,65.5,,,
-2026-10-31,2026-11-07,warriorspirit|theinterrupters,35,Warrior Spirit,The Interrupters,Estreia,Subiu,65.5,,,
-2026-10-31,2026-11-07,icantakethesunoutofthesky|brigittecallsmebaby,36,I Can Take The Sun Out Of The Sky,Brigitte Calls Me Baby,Desceu,Subiu,52.1,,,
-2026-10-31,2026-11-07,lonelyinthefuture|thestrokes,37,Lonely In The Future,The Strokes,Desceu,Subiu,63.0,,,
-2026-10-31,2026-11-07,maybethebestisnow|judahthelion,38,Maybe The Best Is Now,Judah & The Lion,Desceu,Subiu,58.3,,,
-2026-10-31,2026-11-07,flowerinahurricane|justicetameimpalaszakinggizzardthelizardwizard,39,Flower In A Hurricane,"Justice, Tame Impala , SZA & King Gizzard & The Lizard Wizard",Estreia,Subiu,60.2,,,
-2026-10-31,2026-11-07,cold|deadpoetsociety,40,Cold,Dead Poet Society,Desceu,Subiu,51.7,,,
+2026-10-31,2026-11-07,wemightaswellbestrangers|weezerfeaturingwednesday,1,We Might As Well Be Strangers,Weezer Featuring Wednesday,Subiu,Manteve,51.4,Manteve,1.0,True
+2026-10-31,2026-11-07,selfaware|tempercity,2,Self Aware,Temper City,Desceu,Desceu,42.0,Manteve,2.0,False
+2026-10-31,2026-11-07,foolsgold|buffalotrafficjam,3,Fool's Gold,Buffalo Traffic Jam,Subiu,Desceu,37.2,Manteve,3.0,False
+2026-10-31,2026-11-07,babydoll|dominicfike,4,Babydoll,Dominic Fike,Subiu,Subiu,37.4,Manteve,4.0,False
+2026-10-31,2026-11-07,beachesintennessee|cagetheelephant,5,Beaches In Tennessee,Cage the Elephant,Desceu,Desceu,59.4,Desceu,8.0,True
+2026-10-31,2026-11-07,nomoreregrets|almostmonday,6,no more regrets,almost monday,Subiu,Subiu,47.8,Subiu,5.0,True
+2026-10-31,2026-11-07,loser|tameimpala,7,Loser,Tame Impala,Desceu,Subiu,35.6,Subiu,6.0,True
+2026-10-31,2026-11-07,window|foofighters,8,Window,Foo Fighters,Subiu,Subiu,49.8,Subiu,7.0,True
+2026-10-31,2026-11-07,inmyroom|juliawolf,9,In My Room,Julia Wolf,Desceu,Desceu,63.4,Desceu,12.0,True
+2026-10-31,2026-11-07,lovetogo|edgehill,10,Love To Go,Edgehill,Manteve,Subiu,49.8,Subiu,9.0,True
+2026-10-31,2026-11-07,iusedtogotothisbar|joycemanor,11,I Used To Go To This Bar,Joyce Manor,Subiu,Subiu,47.7,Manteve,11.0,False
+2026-10-31,2026-11-07,ikindalikethat|theparadox,12,I Kinda Like That,The Paradox,Desceu,Subiu,45.9,Subiu,10.0,True
+2026-10-31,2026-11-07,freakinout|dexterandthemoonrocks,13,Freakin' Out,Dexter And The Moonrocks,Desceu,Desceu,46.1,Desceu,14.0,True
+2026-10-31,2026-11-07,private|theneighbourhood,14,Private,The Neighbourhood,Subiu,Subiu,49.8,Subiu,13.0,True
+2026-10-31,2026-11-07,evergreen|youngthegiant,15,Evergreen,Young the Giant,Desceu,Subiu,42.2,Manteve,15.0,False
+2026-10-31,2026-11-07,marianne|fontainesdc,16,Marianne,FONTAINES D.C.,Manteve,Subiu,49.8,Manteve,16.0,False
+2026-10-31,2026-11-07,ohyeah|stevelacy,17,Oh Yeah?,Steve Lacy,Manteve,Subiu,48.9,Manteve,17.0,False
+2026-10-31,2026-11-07,youngagain|shinedown,18,Young Again,Shinedown,Subiu,Subiu,49.8,Desceu,19.0,False
+2026-10-31,2026-11-07,dontwannagohometonight|threedaysgrace,19,Don't Wanna Go Home Tonight,Three Days Grace,Subiu,Subiu,50.2,Desceu,20.0,False
+2026-10-31,2026-11-07,heartstop|therevivalists,20,Heart Stop,The Revivalists,Manteve,Subiu,52.4,Subiu,18.0,True
+2026-10-31,2026-11-07,ftr|sublime,21,F.T.R.,Sublime,Subiu,Subiu,62.6,Desceu,22.0,False
+2026-10-31,2026-11-07,backseatdrivin|slightlystoopidwizkhalifaglove,22,Backseat Drivin',"Slightly Stoopid , Wiz Khalifa & G. Love",Subiu,Subiu,50.8,Desceu,23.0,False
+2026-10-31,2026-11-07,exitsigns|leap,23,Exit Signs,LEAP,Subiu,Subiu,52.4,Subiu,21.0,True
+2026-10-31,2026-11-07,lostboys|phoebebridgers,24,Lost Boys,Phoebe Bridgers,Desceu,Desceu,43.4,Desceu,32.0,True
+2026-10-31,2026-11-07,high|incolor,25,High,In Color,Subiu,Subiu,52.4,Desceu,26.0,False
+2026-10-31,2026-11-07,burningout|thelindalindas,26,Burning Out,The Linda Lindas,Subiu,Subiu,48.1,Subiu,24.0,True
+2026-10-31,2026-11-07,cryogen|muse,27,Cryogen,Muse,Subiu,Subiu,41.4,Manteve,27.0,False
+2026-10-31,2026-11-07,stoneoverwater|deathcabforcutie,28,Stone Over Water,Death Cab for Cutie,Subiu,Subiu,63.0,Subiu,25.0,True
+2026-10-31,2026-11-07,roses|chvrches,29,Roses,Chvrches,Subiu,Subiu,63.0,Desceu,31.0,False
+2026-10-31,2026-11-07,blackstars|thesmashingpumpkins,30,Black Stars,The Smashing Pumpkins,Estreia,Subiu,65.5,Subiu,28.0,True
+2026-10-31,2026-11-07,kissmelikeyoumissher|adultleisure,31,Kiss Me Like You Miss Her,Adult Leisure,Subiu,Subiu,62.3,Subiu,30.0,True
+2026-10-31,2026-11-07,edgeoftheearth|thebeaches,32,Edge Of The Earth,The Beaches,Desceu,Desceu,40.5,Desceu,37.0,True
+2026-10-31,2026-11-07,mybodyisntready|sombr,33,My Body Isn't Ready,sombr,Desceu,Subiu,48.6,Desceu,39.0,False
+2026-10-31,2026-11-07,writemealetter|beabadoobee,34,Write Me A Letter,beabadoobee,Subiu,Subiu,65.5,Desceu,36.0,False
+2026-10-31,2026-11-07,warriorspirit|theinterrupters,35,Warrior Spirit,The Interrupters,Estreia,Subiu,65.5,Subiu,33.0,True
+2026-10-31,2026-11-07,icantakethesunoutofthesky|brigittecallsmebaby,36,I Can Take The Sun Out Of The Sky,Brigitte Calls Me Baby,Desceu,Subiu,52.1,Subiu,35.0,True
+2026-10-31,2026-11-07,lonelyinthefuture|thestrokes,37,Lonely In The Future,The Strokes,Desceu,Subiu,63.0,Subiu,34.0,True
+2026-10-31,2026-11-07,maybethebestisnow|judahthelion,38,Maybe The Best Is Now,Judah & The Lion,Desceu,Subiu,58.3,Manteve,38.0,False
+2026-10-31,2026-11-07,flowerinahurricane|justicetameimpalaszakinggizzardthelizardwizard,39,Flower In A Hurricane,"Justice, Tame Impala , SZA & King Gizzard & The Lizard Wizard",Estreia,Subiu,60.2,Subiu,29.0,True
+2026-10-31,2026-11-07,cold|deadpoetsociety,40,Cold,Dead Poet Society,Desceu,Subiu,51.7,Saiu,,False
+2026-11-07,2026-11-14,wemightaswellbestrangers|weezerfeaturingwednesday,1,We Might As Well Be Strangers,Weezer Featuring Wednesday,Manteve,Manteve,51.5,,,
+2026-11-07,2026-11-14,selfaware|tempercity,2,Self Aware,Temper City,Manteve,Desceu,42.4,,,
+2026-11-07,2026-11-14,foolsgold|buffalotrafficjam,3,Fool's Gold,Buffalo Traffic Jam,Manteve,Desceu,35.3,,,
+2026-11-07,2026-11-14,babydoll|dominicfike,4,Babydoll,Dominic Fike,Manteve,Subiu,36.0,,,
+2026-11-07,2026-11-14,nomoreregrets|almostmonday,5,no more regrets,almost monday,Subiu,Subiu,47.8,,,
+2026-11-07,2026-11-14,loser|tameimpala,6,Loser,Tame Impala,Subiu,Subiu,38.7,,,
+2026-11-07,2026-11-14,window|foofighters,7,Window,Foo Fighters,Subiu,Subiu,47.8,,,
+2026-11-07,2026-11-14,beachesintennessee|cagetheelephant,8,Beaches In Tennessee,Cage the Elephant,Desceu,Desceu,61.9,,,
+2026-11-07,2026-11-14,lovetogo|edgehill,9,Love To Go,Edgehill,Subiu,Subiu,47.4,,,
+2026-11-07,2026-11-14,ikindalikethat|theparadox,10,I Kinda Like That,The Paradox,Subiu,Subiu,46.8,,,
+2026-11-07,2026-11-14,iusedtogotothisbar|joycemanor,11,I Used To Go To This Bar,Joyce Manor,Manteve,Subiu,49.8,,,
+2026-11-07,2026-11-14,inmyroom|juliawolf,12,In My Room,Julia Wolf,Desceu,Desceu,49.2,,,
+2026-11-07,2026-11-14,private|theneighbourhood,13,Private,The Neighbourhood,Subiu,Subiu,49.8,,,
+2026-11-07,2026-11-14,freakinout|dexterandthemoonrocks,14,Freakin' Out,Dexter And The Moonrocks,Desceu,Desceu,41.4,,,
+2026-11-07,2026-11-14,evergreen|youngthegiant,15,Evergreen,Young the Giant,Manteve,Subiu,39.4,,,
+2026-11-07,2026-11-14,marianne|fontainesdc,16,Marianne,FONTAINES D.C.,Manteve,Subiu,45.9,,,
+2026-11-07,2026-11-14,ohyeah|stevelacy,17,Oh Yeah?,Steve Lacy,Manteve,Subiu,45.0,,,
+2026-11-07,2026-11-14,heartstop|therevivalists,18,Heart Stop,The Revivalists,Subiu,Subiu,47.4,,,
+2026-11-07,2026-11-14,youngagain|shinedown,19,Young Again,Shinedown,Desceu,Subiu,49.4,,,
+2026-11-07,2026-11-14,dontwannagohometonight|threedaysgrace,20,Don't Wanna Go Home Tonight,Three Days Grace,Desceu,Subiu,50.1,,,
+2026-11-07,2026-11-14,exitsigns|leap,21,Exit Signs,LEAP,Subiu,Subiu,52.5,,,
+2026-11-07,2026-11-14,ftr|sublime,22,F.T.R.,Sublime,Desceu,Subiu,57.9,,,
+2026-11-07,2026-11-14,backseatdrivin|slightlystoopidwizkhalifaglove,23,Backseat Drivin',"Slightly Stoopid , Wiz Khalifa & G. Love",Desceu,Subiu,46.8,,,
+2026-11-07,2026-11-14,burningout|thelindalindas,24,Burning Out,The Linda Lindas,Subiu,Subiu,52.5,,,
+2026-11-07,2026-11-14,stoneoverwater|deathcabforcutie,25,Stone Over Water,Death Cab for Cutie,Subiu,Subiu,59.4,,,
+2026-11-07,2026-11-14,high|incolor,26,High,In Color,Desceu,Subiu,49.4,,,
+2026-11-07,2026-11-14,cryogen|muse,27,Cryogen,Muse,Manteve,Subiu,45.8,,,
+2026-11-07,2026-11-14,blackstars|thesmashingpumpkins,28,Black Stars,The Smashing Pumpkins,Subiu,Subiu,65.5,,,
+2026-11-07,2026-11-14,flowerinahurricane|justicetameimpalaszakinggizzardthelizardwizard,29,Flower In A Hurricane,"Justice, Tame Impala , SZA & King Gizzard & The Lizard Wizard",Subiu,Subiu,65.5,,,
+2026-11-07,2026-11-14,kissmelikeyoumissher|adultleisure,30,Kiss Me Like You Miss Her,Adult Leisure,Subiu,Subiu,58.4,,,
+2026-11-07,2026-11-14,roses|chvrches,31,Roses,Chvrches,Desceu,Subiu,58.0,,,
+2026-11-07,2026-11-14,lostboys|phoebebridgers,32,Lost Boys,Phoebe Bridgers,Desceu,Desceu,34.9,,,
+2026-11-07,2026-11-14,warriorspirit|theinterrupters,33,Warrior Spirit,The Interrupters,Subiu,Subiu,65.5,,,
+2026-11-07,2026-11-14,lonelyinthefuture|thestrokes,34,Lonely In The Future,The Strokes,Subiu,Subiu,59.9,,,
+2026-11-07,2026-11-14,icantakethesunoutofthesky|brigittecallsmebaby,35,I Can Take The Sun Out Of The Sky,Brigitte Calls Me Baby,Subiu,Subiu,48.1,,,
+2026-11-07,2026-11-14,writemealetter|beabadoobee,36,Write Me A Letter,beabadoobee,Desceu,Subiu,58.4,,,
+2026-11-07,2026-11-14,edgeoftheearth|thebeaches,37,Edge Of The Earth,The Beaches,Desceu,Saiu,42.6,,,
+2026-11-07,2026-11-14,maybethebestisnow|judahthelion,38,Maybe The Best Is Now,Judah & The Lion,Manteve,Subiu,52.7,,,
+2026-11-07,2026-11-14,mybodyisntready|sombr,39,My Body Isn't Ready,sombr,Desceu,Saiu,44.3,,,
+2026-11-07,2026-11-14,silencio|u2,40,Silencio,U2,Estreia,Subiu,60.1,,,
