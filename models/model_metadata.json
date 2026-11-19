@@ -1,21 +1,21 @@
 {
   "model_name": "Gradient Boosting",
   "target": "direction_next_week",
-  "cv_f1_macro": 0.5117071439480225,
-  "test_f1_macro": 0.39440907460545194,
-  "test_accuracy": 0.55,
-  "baseline_majority_accuracy": 0.46875,
-  "baseline_movement_accuracy": 0.4166666666666667,
+  "cv_f1_macro": 0.5219801774955147,
+  "test_f1_macro": 0.3786721849060245,
+  "test_accuracy": 0.5291666666666667,
+  "baseline_majority_accuracy": 0.4583333333333333,
+  "baseline_movement_accuracy": 0.42291666666666666,
   "best_parameters": {
     "model__learning_rate": 0.05,
     "model__max_depth": 1,
     "model__min_samples_leaf": 5,
-    "model__n_estimators": 50
+    "model__n_estimators": 100
   },
-  "trained_through_chart_date": "2026-11-07",
-  "forecast_for": "2026-11-14",
-  "test_start": "2026-08-15",
-  "test_end": "2026-10-31",
+  "trained_through_chart_date": "2026-11-14",
+  "forecast_for": "2026-11-21",
+  "test_start": "2026-08-22",
+  "test_end": "2026-11-07",
   "features": [
     "rank",
     "last_week_rank",
