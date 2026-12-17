@@ -1,19 +1,21 @@
 {
-  "model_name": "Regressao logistica",
+  "model_name": "Gradient Boosting",
   "target": "direction_next_week",
-  "cv_f1_macro": 0.48766037443676263,
-  "test_f1_macro": 0.4163143689522756,
-  "test_accuracy": 0.48541666666666666,
-  "baseline_majority_accuracy": 0.4354166666666667,
-  "baseline_movement_accuracy": 0.3854166666666667,
+  "cv_f1_macro": 0.4484170465778983,
+  "test_f1_macro": 0.38122446030210866,
+  "test_accuracy": 0.5229166666666667,
+  "baseline_majority_accuracy": 0.44375,
+  "baseline_movement_accuracy": 0.3875,
   "best_parameters": {
-    "model__C": 10.0,
-    "model__class_weight": null
+    "model__learning_rate": 0.05,
+    "model__max_depth": 1,
+    "model__min_samples_leaf": 5,
+    "model__n_estimators": 100
   },
-  "trained_through_chart_date": "2026-12-05",
-  "forecast_for": "2026-12-12",
-  "test_start": "2026-09-12",
-  "test_end": "2026-11-28",
+  "trained_through_chart_date": "2026-12-12",
+  "forecast_for": "2026-12-19",
+  "test_start": "2026-09-19",
+  "test_end": "2026-12-05",
   "features": [
     "rank",
     "last_week_rank",
