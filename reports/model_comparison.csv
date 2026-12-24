@@ -1,7 +1,7 @@
 modelo,cv_f1_macro,melhores_parametros,acuracia,precisao_macro,recall_macro,f1_macro
-Gradient Boosting,0.4484170465778983,"{""model__learning_rate"": 0.05, ""model__max_depth"": 1, ""model__min_samples_leaf"": 5, ""model__n_estimators"": 100}",0.5229166666666667,0.5645228096244617,0.37889450102677924,0.38122446030210866
-Regressao logistica,0.4464470724831149,"{""model__C"": 10.0, ""model__class_weight"": null}",0.49375,0.5077545233182443,0.3963462908032387,0.41814269405737814
-Random Forest,0.44643360431112605,"{""model__class_weight"": ""balanced_subsample"", ""model__max_depth"": null, ""model__min_samples_leaf"": 2}",0.4979166666666667,0.4320163496986189,0.4587192398376514,0.43751844667260426
-KNN,0.42343704464797116,"{""model__n_neighbors"": 21, ""model__weights"": ""uniform""}",0.5,0.4932289650277455,0.3960364420198165,0.4067051724819056
-Baseline classe mais comum,,,0.44375,0.1109375,0.25,0.15367965367965367
-Baseline repetir movimento,,,0.3875,0.2727380555299963,0.287897488020909,0.2791444250436518
+Random Forest,0.4650404458117234,"{""model__class_weight"": ""balanced_subsample"", ""model__max_depth"": null, ""model__min_samples_leaf"": 2}",0.48125,0.4173547926701837,0.4429431265454743,0.4211504819381532
+Gradient Boosting,0.45231251760325364,"{""model__learning_rate"": 0.1, ""model__max_depth"": 1, ""model__min_samples_leaf"": 5, ""model__n_estimators"": 100}",0.5395833333333333,0.5604962775200473,0.390696754164289,0.39814431437549075
+Regressao logistica,0.4521317860485259,"{""model__C"": 10.0, ""model__class_weight"": null}",0.5041666666666667,0.5039517453955433,0.3920774911007853,0.41185426625748717
+KNN,0.42412475946821737,"{""model__n_neighbors"": 21, ""model__weights"": ""uniform""}",0.51875,0.4943035786562332,0.4140979525012907,0.4249512491888384
+Baseline classe mais comum,,,0.45,0.1125,0.25,0.15517241379310345
+Baseline repetir movimento,,,0.39375,0.2747652582159624,0.290164499605989,0.28129039748672835
