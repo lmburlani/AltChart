@@ -1,20 +1,19 @@
 {
-  "model_name": "Random Forest",
+  "model_name": "Regressao logistica",
   "target": "direction_next_week",
-  "cv_f1_macro": 0.4650404458117234,
-  "test_f1_macro": 0.4211504819381532,
-  "test_accuracy": 0.48125,
-  "baseline_majority_accuracy": 0.45,
-  "baseline_movement_accuracy": 0.39375,
+  "cv_f1_macro": 0.4578765558305342,
+  "test_f1_macro": 0.43418118517094206,
+  "test_accuracy": 0.51875,
+  "baseline_majority_accuracy": 0.45416666666666666,
+  "baseline_movement_accuracy": 0.39791666666666664,
   "best_parameters": {
-    "model__class_weight": "balanced_subsample",
-    "model__max_depth": null,
-    "model__min_samples_leaf": 2
+    "model__C": 0.1,
+    "model__class_weight": null
   },
-  "trained_through_chart_date": "2026-12-19",
-  "forecast_for": "2026-12-26",
-  "test_start": "2026-09-26",
-  "test_end": "2026-12-12",
+  "trained_through_chart_date": "2026-12-26",
+  "forecast_for": "2027-01-02",
+  "test_start": "2026-10-03",
+  "test_end": "2026-12-19",
   "features": [
     "rank",
     "last_week_rank",
